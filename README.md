@@ -12,8 +12,6 @@
   </a>
 </p>
 
----
-
 ## About
 
 I'm Saad — a self-taught developer who got into programming because I wanted to build things that actually matter. I care a lot about clean code, fast interfaces, and experiences that feel effortless to use.
@@ -22,8 +20,6 @@ I'm Saad — a self-taught developer who got into programming because I wanted t
 - 📖 &nbsp;Exploring **Next.js**, **TypeScript**, and backend architecture
 - 🎯 &nbsp;Long-term goal: work in **AI/ML engineering**
 - 💬 &nbsp;Always down to talk tech, ideas, or just vibe
-
----
 
 ## Tech
 
@@ -53,8 +49,6 @@ I'm Saad — a self-taught developer who got into programming because I wanted t
 ![VS Code](https://img.shields.io/badge/VS%20Code-111111?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
 ![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=F24E1E)
 
----
-
 ## Stats
 
 <picture>
@@ -83,16 +77,14 @@ I'm Saad — a self-taught developer who got into programming because I wanted t
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=saaddahub&hide_border=true&background=0d0d0d&stroke=222222&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=888888&currStreakLabel=888888&sideLabels=888888&dates=444444"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=0d0d0d&color=888888&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true"
   >
   <img
-    src="https://streak-stats.demolab.com?user=saaddahub&hide_border=true&background=ffffff&stroke=f0f0f0&ring=111111&fire=111111&currStreakNum=111111&sideNums=555555&currStreakLabel=555555&sideLabels=555555&dates=aaaaaa"
-    alt="GitHub Streak"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=ffffff&color=555555&line=111111&point=111111&area=true&area_color=111111&hide_border=true"
+    alt="Contribution Activity"
     width="100%"
   >
 </picture>
-
----
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=saaddahub&style=flat-square&label=profile+views&color=111111" alt="profile views"/>
