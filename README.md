@@ -1,70 +1,99 @@
-# Hey there! I'm Saad 👋
+<!-- Dynamic banner — adapts to GitHub light/dark mode automatically -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="saaddahub" width="100%">
+</picture>
 
-<p align="center">
-  <img src="banner.svg" alt="Saad's Banner" width="100%" />
-</p>
+<br/>
 
 <p align="center">
   <a href="https://github.com/saaddahub">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=00F2FE&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=50&amp;lines=Creative+Full-Stack+Developer;Building+modern+web+experiences;Problem+solver+%26+learner" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/normal-badge.png?key=saaddahub&amp;style=flat-square&amp;label=PROFILE+VIEWS&amp;color=00f2fe" alt="saaddahub views" />
-</p>
-
----
-
-### 💫 About Me
-
-* 💻 **Passionate Web Developer** specializing in creating interactive and responsive web applications.
-* 🎓 **Always Learning:** Currently diving deeper into **React, Next.js, and advanced backend systems**.
-* 🎨 **UI/UX Lover:** I love designing sleek interfaces that balance aesthetics with user experience.
-* 🎯 **Goals:** Constantly improving my problem-solving skills and building impact-driven projects.
-
----
-
-### 🛠️ My Tech Stack
-
-#### 🌐 Frontend Development
-<a href="https://html.spec.whatwg.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /></a>
-<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&amp;logo=react&amp;logoColor=%2361DAFB" alt="React" /></a>
-
-#### ⚙️ Backend &amp; Databases
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="ExpressJS" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&amp;logo=firebase&amp;logoColor=orange" alt="Firebase" /></a>
-
-#### 🧰 Tools &amp; Design
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /></a>
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC.svg?style=for-the-badge&amp;logo=visual-studio-code&amp;logoColor=white" alt="VS Code" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" /></a>
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=saaddahub&amp;show_icons=true&amp;title_color=00f2fe&amp;icon_color=f355da&amp;text_color=ffffff&amp;bg_color=0c0a21&amp;border_color=7f5af0&amp;hide_border=false" alt="Saad's GitHub Stats" height="150" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&amp;layout=compact&amp;title_color=00f2fe&amp;icon_color=f355da&amp;text_color=ffffff&amp;bg_color=0c0a21&amp;border_color=7f5af0&amp;hide_border=false" alt="Top Languages" height="150" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=saaddahub&amp;currStreakNum=00f2fe&amp;sideNums=ffffff&amp;sideLabels=ffffff&amp;dates=ffffff&amp;ring=00f2fe&amp;fire=f355da&amp;stroke=7f5af0&amp;background=0c0a21&amp;hide_border=false" alt="GitHub Streak" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=555555&center=true&vCenter=true&width=480&height=40&lines=Building+things+for+the+web.;Learning+something+new+every+day.;Open+to+collaborate+on+cool+projects." alt="Typing SVG"/>
   </a>
 </p>
 
 ---
 
-<p align="center">
-  🤖 Designed with 💙 by Antigravity AI
+## About
+
+I'm Saad — a self-taught developer who got into programming because I wanted to build things that actually matter. I care a lot about clean code, fast interfaces, and experiences that feel effortless to use.
+
+- 🔨 &nbsp;Currently building with **React** and **Node.js**
+- 📖 &nbsp;Exploring **Next.js**, **TypeScript**, and backend architecture
+- 🎯 &nbsp;Long-term goal: work in **AI/ML engineering**
+- 💬 &nbsp;Always down to talk tech, ideas, or just vibe
+
+---
+
+## Tech
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**Backend & DB**
+
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=FFCA28)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
+![VS Code](https://img.shields.io/badge/VS%20Code-111111?style=flat-square&logo=visual-studio-code&logoColor=007ACC)
+![Figma](https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=F24E1E)
+
+---
+
+## Stats
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&icon_color=ffffff&ring_color=ffffff&count_private=true"
+  >
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=111111&ring_color=111111&count_private=true"
+    alt="GitHub Stats"
+    height="165"
+  >
+</picture>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&langs_count=6"
+  >
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&langs_count=6"
+    alt="Top Languages"
+    height="165"
+  >
+</picture>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=saaddahub&hide_border=true&background=0d0d0d&stroke=222222&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=888888&currStreakLabel=888888&sideLabels=888888&dates=444444"
+  >
+  <img
+    src="https://streak-stats.demolab.com?user=saaddahub&hide_border=true&background=ffffff&stroke=f0f0f0&ring=111111&fire=111111&currStreakNum=111111&sideNums=555555&currStreakLabel=555555&sideLabels=555555&dates=aaaaaa"
+    alt="GitHub Streak"
+    width="100%"
+  >
+</picture>
+
+---
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=saaddahub&style=flat-square&label=profile+views&color=111111" alt="profile views"/>
 </p>
