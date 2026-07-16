@@ -14,12 +14,12 @@
 
 ## About
 
-I build fast, polished web products for clients who care about quality. Whether it's a landing page that converts, a full-stack app that scales, or a UI that people actually enjoy using — I deliver clean work, on time.
+I build fast, polished web products for clients who care about quality. Whether it's a landing page that converts, a full-stack app that scales, or a UI that people actually enjoy using. Clean work, on time.
 
-- ⚡ &nbsp;**Available for freelance & contract work** — web apps, dashboards, APIs
+- ⚡ &nbsp;**Available for freelance & contract work** · web apps, dashboards, APIs
 - 🎯 &nbsp;Focused on **performance, clean architecture, and real business outcomes**
 - 🤝 &nbsp;Comfortable working directly with founders, designers, and product teams
-- 📩 &nbsp;Reach out — I respond fast and keep communication tight
+- 📩 &nbsp;Reach out. Fast responses, tight communication.
 
 ## Tech
 
