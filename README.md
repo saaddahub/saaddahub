@@ -8,18 +8,18 @@
 
 <p align="center">
   <a href="https://github.com/saaddahub">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=555555&center=true&vCenter=true&width=480&height=40&lines=Building+things+for+the+web.;Learning+something+new+every+day.;Open+to+collaborate+on+cool+projects." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=555555&center=true&vCenter=true&width=520&height=40&lines=I+build+web+products+that+convert.;Clean+code.+Fast+delivery.+Real+results.;Let%27s+build+something+people+actually+use." alt="Typing SVG"/>
   </a>
 </p>
 
 ## About
 
-I'm Saad — a self-taught developer who got into programming because I wanted to build things that actually matter. I care a lot about clean code, fast interfaces, and experiences that feel effortless to use.
+I build fast, polished web products for clients who care about quality. Whether it's a landing page that converts, a full-stack app that scales, or a UI that people actually enjoy using — I deliver clean work, on time.
 
-- 🔨 &nbsp;Currently building with **React** and **Node.js**
-- 📖 &nbsp;Exploring **Next.js**, **TypeScript**, and backend architecture
-- 🎯 &nbsp;Long-term goal: work in **AI/ML engineering**
-- 💬 &nbsp;Always down to talk tech, ideas, or just vibe
+- ⚡ &nbsp;**Available for freelance & contract work** — web apps, dashboards, APIs
+- 🎯 &nbsp;Focused on **performance, clean architecture, and real business outcomes**
+- 🤝 &nbsp;Comfortable working directly with founders, designers, and product teams
+- 📩 &nbsp;Reach out — I respond fast and keep communication tight
 
 ## Tech
 
