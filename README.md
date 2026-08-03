@@ -1,7 +1,7 @@
 <!-- Dynamic banner — adapts to GitHub light/dark mode automatically -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="saaddahub" width="100%">
+  <img src="banner-light.svg" alt="Saad" width="100%">
 </picture>
 
 <br/>
@@ -65,10 +65,10 @@ I build fast, polished web products for clients who care about quality. Whether 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&langs_count=6"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Saad&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&langs_count=6"
   >
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&langs_count=6"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saad&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&langs_count=6"
     alt="Top Languages"
     height="165"
   >
@@ -77,7 +77,7 @@ I build fast, polished web products for clients who care about quality. Whether 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=0d0d0d&color=888888&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Saad&bg_color=0d0d0d&color=888888&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true"
   >
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=ffffff&color=555555&line=111111&point=111111&area=true&area_color=111111&hide_border=true"
