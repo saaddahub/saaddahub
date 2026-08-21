@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/saaddahub">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=f5f5f4&background=00000000&center=true&vCenter=true&width=600&height=40&lines=I+build+products+that+ship+faster+and+convert+better.;Engineering+web+experiences+with+real+business+value.;Fast,+polished,+and+built+to+scale." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=f5f5f4&background=00000000&center=true&vCenter=true&width=600&height=40&lines=I+engineer+web+applications.;Partnering+with+product+teams+to+ship.;Focusing+on+performance+and+finish." alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,12 +18,12 @@
 
 ## About
 
-I build fast, polished web products for clients who care about quality. Whether it's a landing page that converts, a full-stack app that scales, or a UI that people actually enjoy using. Clean work, on time.
+I am a full-stack developer focused on the web. I work directly with founders and design teams to build interfaces that perform well and feel finished. No filler, no bloated process—just clean architecture and reliable delivery.
 
-- ⚡ &nbsp;**Available for freelance & contract work** — building scalable web apps and high-conversion interfaces.
-- 🎯 &nbsp;**Outcome-driven development** — prioritizing performance, clean architecture, and real business metrics.
-- 🤝 &nbsp;**Direct collaboration** — partnering closely with founders, designers, and product teams to ship faster.
-- 📩 &nbsp;**Clear communication** — fast responses, zero filler, and tight project management.
+- **Current status:** Available for freelance and contract engagements.
+- **Focus:** Frontend architecture, performance tuning, and shipping complete products rather than just closing tickets.
+- **Collaboration:** I prefer direct lines of communication. Fast iteration, honest feedback, and clear expectations.
+- **Process:** Read the brief, direct the solution, build the system, hand it over cleanly.
 
 ## Tech
 
