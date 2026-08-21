@@ -58,10 +58,10 @@ I build fast, polished web products for clients who care about quality. Whether 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&icon_color=ffffff&ring_color=ffffff&count_private=true"
+    srcset="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=f5f5f4&text_color=a3a3a0&icon_color=c9b6f7&ring_color=c9b6f7&count_private=true"
   >
   <img
-    src="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=111111&ring_color=111111&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=saaddahub&show_icons=true&hide_border=true&bg_color=f5f5f4&title_color=0a0a0a&text_color=555555&icon_color=8a5cf5&ring_color=8a5cf5&count_private=true"
     alt="GitHub Stats"
     height="165"
   >
@@ -69,10 +69,10 @@ I build fast, polished web products for clients who care about quality. Whether 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Saad&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=888888&langs_count=6"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=f5f5f4&text_color=a3a3a0"
   >
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saad&layout=compact&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&langs_count=6"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=saaddahub&layout=compact&hide_border=true&bg_color=f5f5f4&title_color=0a0a0a&text_color=555555"
     alt="Top Languages"
     height="165"
   >
@@ -81,15 +81,24 @@ I build fast, polished web products for clients who care about quality. Whether 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-activity-graph.vercel.app/graph?username=Saad&bg_color=0d0d0d&color=888888&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true"
+    srcset="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=0a0a0a&color=a3a3a0&line=c9b6f7&point=f5f0a8&area=true&area_color=c9b6f7&hide_border=true"
   >
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=ffffff&color=555555&line=111111&point=111111&area=true&area_color=111111&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=saaddahub&bg_color=f5f5f4&color=555555&line=8a5cf5&point=c4b82d&area=true&area_color=8a5cf5&hide_border=true"
     alt="Contribution Activity"
     width="100%"
   >
 </picture>
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=saaddahub&style=flat-square&label=profile+views&color=111111" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=saaddahub&style=flat-square&label=profile+views&color=0a0a0a&labelColor=0a0a0a" alt="profile views"/>
 </p>
+
+<br/>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/View_my_portfolio-f5f5f4?style=for-the-badge&logoColor=0a0a0a)](https://saaddahub.vercel.app)
+[![Email](https://img.shields.io/badge/Get_in_touch-0a0a0a?style=for-the-badge&logo=maildotru&logoColor=f5f5f4)](mailto:hello@example.com)
+
+</div>
