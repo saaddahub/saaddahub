@@ -8,18 +8,22 @@
 
 <p align="center">
   <a href="https://github.com/saaddahub">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=555555&center=true&vCenter=true&width=520&height=40&lines=I+build+web+products+that+convert.;Clean+code.+Fast+delivery.+Real+results.;Let%27s+build+something+people+actually+use." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=f5f5f4&background=00000000&center=true&vCenter=true&width=600&height=40&lines=I+build+products+that+ship+faster+and+convert+better.;Engineering+web+experiences+with+real+business+value.;Fast,+polished,+and+built+to+scale." alt="Typing SVG"/>
   </a>
 </p>
+
+<div align="center">
+  <code>PRODUCT ENGINEER</code> · <code>AVAILABLE FOR WORK</code>
+</div>
 
 ## About
 
 I build fast, polished web products for clients who care about quality. Whether it's a landing page that converts, a full-stack app that scales, or a UI that people actually enjoy using. Clean work, on time.
 
-- ⚡ &nbsp;**Available for freelance & contract work** · web apps, dashboards, APIs
-- 🎯 &nbsp;Focused on **performance, clean architecture, and real business outcomes**
-- 🤝 &nbsp;Comfortable working directly with founders, designers, and product teams
-- 📩 &nbsp;Reach out. Fast responses, tight communication.
+- ⚡ &nbsp;**Available for freelance & contract work** — building scalable web apps and high-conversion interfaces.
+- 🎯 &nbsp;**Outcome-driven development** — prioritizing performance, clean architecture, and real business metrics.
+- 🤝 &nbsp;**Direct collaboration** — partnering closely with founders, designers, and product teams to ship faster.
+- 📩 &nbsp;**Clear communication** — fast responses, zero filler, and tight project management.
 
 ## Tech
 
