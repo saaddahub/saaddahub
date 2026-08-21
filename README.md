@@ -1,7 +1,7 @@
 <!-- Dynamic banner — adapts to GitHub light/dark mode automatically -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Saad" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=2">
+  <img src="banner-light.svg?v=2" alt="Saad" width="100%">
 </picture>
 
 <br/>
